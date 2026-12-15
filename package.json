@@ -1,0 +1,37 @@
+{
+  "name": "hreflang-audit",
+  "version": "0.1.0",
+  "description": "Check that a multilingual site's sitemap, canonicals and hreflang agree, the way Googlebot sees them. Plus an IndexNow sender for new URLs. Zero dependencies.",
+  "type": "module",
+  "bin": {
+    "hreflang-audit": "bin/hreflang-audit.mjs"
+  },
+  "exports": {
+    ".": "./src/audit.mjs",
+    "./indexnow": "./src/indexnow.mjs",
+    "./report": "./src/report.mjs"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "seo",
+    "hreflang",
+    "sitemap",
+    "canonical",
+    "i18n",
+    "multilingual",
+    "indexnow",
+    "search-console",
+    "nextjs",
+    "audit"
+  ],
+  "license": "MIT"
+}

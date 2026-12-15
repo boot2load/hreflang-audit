@@ -1,0 +1,4 @@
+node_modules/
+.indexnow-state.json
+report.md
+*.json.out
